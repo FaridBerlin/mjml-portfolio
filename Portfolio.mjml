@@ -1,0 +1,533 @@
+<mjml>
+  <mj-head>
+    <mj-style inline="inline"
+      >.hide-desktop-block,.hide-desktop-inline-block,.hide-block{display:none!important;mso-hide:all!important}.direction-rtl,.navbar-direction-rtl
+      .mj-link{direction:rtl}</mj-style
+    >
+    <mj-style
+      >.mjbody a{color:inherit}@media (max-width:
+      480px){.hide-mobile-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-block{display:block!important}.hide-mobile-inline-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-inline-block{display:inline-block!important}}</mj-style
+    >
+    <mj-style>.neon-text { text-shadow: 0 0 10px #00ff00; }</mj-style>
+    <mj-style
+      >.mjbody a, .mjbody a:hover, .mjbody a:active, .mjbody a[href], .mjbody
+      a[href]:hover, .mjbody a[href]:active {color: inherit;text-decoration:
+      underline}</mj-style
+    >
+    <mj-breakpoint width="480px" />
+    <mj-font
+      name="Roboto"
+      href="https://fonts.googleapis.com/css?family=Roboto:400,700"
+    />
+  </mj-head>
+  <mj-body width="600px" background-color="#000000" css-class="mjbody">
+    <mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="150px 0"
+      padding-top="50px"
+      background-url="https://www.datapacific.com/wp-content/uploads/2024/02/These-7-AI-Trends-Are-Sweeping-the-Cybersecurity-Realm-scaled-1.jpg"
+      background-size="cover"
+    ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section padding="20px 0"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="36px"
+          padding="10px 25px"
+          font-weight="bold"
+          >Farid Hima</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="18px"
+          padding="10px 25px"
+          >Junior Full Stack Developer</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          ><span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >JavaScript</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >TypeScript</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >React</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Python</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Flask</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Docker</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Node.js</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Express.js</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MongoDB</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MySQL</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >PHP</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >React Native</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Tailwind CSS</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Git</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >GitHub</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Clerk</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >API Development</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Postman</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >AI Automation</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Zapier</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >n8n</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Astro</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >HTML</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >CSS</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >YAML</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MJML</span
+          ></mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      background-url="https://cdn.shopify.com/s/files/1/0863/8971/9346/files/173591821465514_photo-1451187580459-43490279c0fa.png"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          font-weight="bold"
+          >📧 Contact Me</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Roboto, Arial, sans-serif"
+          padding="10px 25px"
+          >Let's connect and build something amazing!</mj-text
+        ><mj-button
+          background-color="#00aaff"
+          border-radius="25px"
+          font-family="Roboto, Arial, sans-serif"
+          inner-padding="10px 25px 10px 25px"
+          padding="10px 25px"
+          padding-top="15px"
+          padding-right="30px"
+          padding-bottom="15px"
+          padding-left="30px"
+          href="https://github.com/FaridBerlin"
+          >View GitHub</mj-button
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      background-url="https://cdn.shopify.com/s/files/1/0863/8971/9346/files/173591821465514_photo-1451187580459-43490279c0fa.png"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          >🎯 Interests</mj-text
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Roboto, Arial, sans-serif"
+          padding="10px 25px"
+          >AI Automation, Game Development, Content Creation, Fitness,
+          Chess</mj-text
+        ><mj-button
+          background-color="#00aaff"
+          border-radius="5px"
+          font-family="Roboto, Arial, sans-serif"
+          inner-padding="10px 25px 10px 25px"
+          padding="10px 25px"
+          >Learn More</mj-button
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#002244"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          >🌍 Languages</mj-text
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          ><span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >German</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >English</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Persian/Kurdish</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Arabic</span
+          ></mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#001122"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="12px"
+          padding="10px 25px"
+          >© 2024 Farid Hima. All rights reserved.</mj-text
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Roboto, Arial, sans-serif"
+          font-size="10px"
+          padding="10px 25px"
+          >bughunterf@gmail.com | Berlin, Germany |
+          github.com/FaridBerlin</mj-text
+        ></mj-column
+      ></mj-section
+    >
+  </mj-body>
+</mjml>
