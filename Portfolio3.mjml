@@ -1,0 +1,598 @@
+<mjml>
+  <mj-head>
+    <mj-style inline="inline"
+      >.hide-desktop-block,.hide-desktop-inline-block,.hide-block{display:none!important;mso-hide:all!important}.direction-rtl,.navbar-direction-rtl
+      .mj-link{direction:rtl}</mj-style
+    >
+    <mj-style
+      >.mjbody a{color:inherit}@media (max-width:
+      480px){.hide-mobile-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-block{display:block!important}.hide-mobile-inline-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-inline-block{display:inline-block!important}.skill-chip{display:block!important;margin:5px
+      auto!important}}</mj-style
+    >
+    <mj-style>.neon-text { text-shadow: 0 0 10px #00ff00; }</mj-style>
+    <mj-style
+      >.mjbody a, .mjbody a:hover, .mjbody a:active, .mjbody a[href], .mjbody
+      a[href]:hover, .mjbody a[href]:active {color: inherit;text-decoration:
+      underline}</mj-style
+    >
+    <mj-breakpoint width="480px" />
+  </mj-head>
+  <mj-body width="600px" background-color="#020745" css-class="mjbody">
+    <mj-raw></mj-raw
+    ><mj-section background-color="#ffffff" padding="20px"
+      ><mj-column>
+        <mj-text
+          align="left"
+          color="#000000"
+          font-family="Arial, sans-serif"
+          font-size="14px"
+          line-height="1.5"
+          >Dear Hana,<br /><br />
+          I am currently studying full-stack web development at DCI in Berlin,
+          and I am interested in applying for the Backend Developer Internship.
+          I am excited by the chance to work on a product with real social
+          impact, and your mission to help young adults build meaningful
+          real-life connections and reduce loneliness with an AI-powered app
+          strongly resonates with me.<br /><br />
+          My core stack is JavaScript/TypeScript with Node.js and Express,
+          complemented by MongoDB. In my main project at the moment, NutriMind,
+          I am developing a full-stack application where the backend exposes
+          REST APIs, integrates external and AI-based services, and stores data
+          in MongoDB. This work has given me hands-on experience in designing
+          endpoints, handling asynchronous operations and considering
+          performance and reliability in a production-like setup.<br /><br />
+          I am eager to deepen my knowledge in a real cloud environment and to
+          learn more about observability, secure architecture and data
+          pipelines.<br /><br />
+          I am especially motivated by the prospect of working directly with
+          your CPO/CTO on backend features, contributing to your APIs and
+          observing how a consumer app backend evolves in practice. I enjoy
+          collaborating with small international teams and working independently
+          with clear guidance and feedback loops. As part of my studies, I am
+          required to complete a mandatory internship of at least two months,
+          which I could fulfill with your company. I would also be happy to
+          extend the internship to six months on a part-time basis, if this
+          would be beneficial for your roadmap.<br /><br />
+          I am available to start on 6 February 2026 (or another date that suits
+          you) and I am happy to undertake an unpaid internship, as my main goal
+          is to gain real production experience and strong mentoring, and to
+          contribute meaningful work to your backend. I would be glad to discuss
+          how I can support your engineering team and grow with Bekodu.<br /><br />
+          Best regards,<br />
+          Farid Hima</mj-text
+        >
+      </mj-column></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="150px 0"
+      padding-top="50px"
+      background-color="#00aaff"
+      ><mj-column>
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="39px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Farid Hima</mj-text
+        >
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="28px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Junior Full Stack Developer</mj-text
+        >
+      </mj-column></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section padding="20px 0"
+      ><mj-column>
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Skills</mj-text
+        >
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          line-height="1.5"
+          ><span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >JavaScript</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >TypeScript</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >React</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Python</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Flask</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Docker</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Node.js</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Express.js</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >MongoDB</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >MySQL</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >PHP</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >React Native</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Tailwind CSS</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Git</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >GitHub</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Clerk</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >API Development</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Postman</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >AI Automation</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Zapier</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >n8n</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Astro</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >HTML</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >CSS</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >YAML</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >MJML</span
+          >
+        </mj-text>
+      </mj-column> </mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      background-color="#00aaff"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="26px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Contact Me</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          padding="10px 25px"
+          line-height="1.5"
+          font-size="20px"
+          >Let's connect and build something amazing!</mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="10px 0"
+      padding-top="10px"
+      padding-right="30px"
+      padding-bottom="10px"
+      padding-left="30px"
+      background-color="#14e1d3"
+      ><mj-column
+        ><mj-social mode="horizontal" icon-size="40px" padding="5px"
+          ><mj-social-element
+            name="custom"
+            src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
+            href="https://github.com/FaridBerlin"
+            alt="GitHub"
+          ></mj-social-element
+          ><mj-social-element
+            name="custom"
+            src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+            href="https://www.linkedin.com/in/farid-hima-834521389/"
+            alt="LinkedIn"
+          ></mj-social-element></mj-social></mj-column></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      background-color="#1bbfb4"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Interests</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          padding="10px 25px"
+          line-height="1.5"
+          >AI Automation, Game Development, Content Creation, Fitness,
+          Chess</mj-text
+        ><mj-button
+          background-color="#00aaff"
+          border-radius="5px"
+          font-family="Arial, sans-serif"
+          inner-padding="10px 25px 10px 25px"
+          padding="10px 25px"
+          href="https://github.com/FaridBerlin?tab=repositories"
+          >Learn More</mj-button
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#39ad15"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Languages</mj-text
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          line-height="1.5"
+          ><span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >German</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >English</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Persian</span
+          >
+
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Kurdish</span
+          >
+
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Arabic</span
+          ></mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#002202"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Arial, sans-serif"
+          font-size="12px"
+          padding="10px 25px"
+          line-height="1.5"
+          >© 2024 Farid Hima. All rights reserved.</mj-text
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Arial, sans-serif"
+          font-size="10px"
+          padding="10px 25px"
+          line-height="1.5"
+          >bughunterf@gmail.com | Berlin, Germany |
+          github.com/FaridBerlin</mj-text
+        ></mj-column
+      ></mj-section
+    >
+  </mj-body>
+</mjml>

@@ -1,0 +1,610 @@
+<mjml>
+  <mj-head>
+    <mj-style inline="inline"
+      >.hide-desktop-block,.hide-desktop-inline-block,.hide-block{display:none!important;mso-hide:all!important}.direction-rtl,.navbar-direction-rtl
+      .mj-link{direction:rtl}</mj-style
+    >
+    <mj-style
+      >.mjbody a{color:inherit}@media (max-width:
+      480px){.hide-mobile-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-block{display:block!important}.hide-mobile-inline-block{max-height:0px;overflow:hidden;display:none!important}.hide-desktop-inline-block{display:inline-block!important}.skill-chip{display:block!important;margin:5px
+      auto!important}}</mj-style
+    >
+    <mj-style>.neon-text { text-shadow: 0 0 10px #00ff00; }</mj-style>
+    <mj-style
+      >.mjbody a, .mjbody a:hover, .mjbody a:active, .mjbody a[href], .mjbody
+      a[href]:hover, .mjbody a[href]:active {color: inherit;text-decoration:
+      underline}</mj-style
+    >
+    <mj-breakpoint width="480px" />
+  </mj-head>
+  <mj-body width="600px" background-color="#020745" css-class="mjbody">
+    <mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="150px 0"
+      padding-top="50px"
+      background-color="#00aaff"
+      ><mj-column>
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="39px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Farid Hima</mj-text
+        >
+        <mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="28px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Junior Full Stack Developer</mj-text
+        >
+      </mj-column></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section padding="20px 0"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Skills</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          line-height="1.5"
+          ><span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >JavaScript</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >TypeScript</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >React</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Python</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Flask</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Docker</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Node.js</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Express.js</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MongoDB</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MySQL</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >PHP</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >React Native</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Tailwind CSS</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Git</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >GitHub</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Clerk</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >API Development</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Postman</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >AI Automation</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Zapier</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >n8n</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >Astro</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >HTML</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >CSS</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >YAML</span
+          >
+          <span
+            class="skill-chip"
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 5px;
+              display: inline-block;
+              border-radius: 5px;
+              box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+            "
+            >MJML</span
+          ></mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      background-color="#00aaff"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="26px"
+          padding="10px 25px"
+          font-weight="bold"
+          line-height="1.5"
+          >Contact Me</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          padding="10px 25px"
+          line-height="1.5"
+          font-size="20px"
+          >Let's connect and build something amazing!</mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="10px 0"
+      padding-top="10px"
+      padding-right="30px"
+      padding-bottom="10px"
+      padding-left="30px"
+      background-color="#14e1d3"
+      ><mj-group>
+        <mj-column>
+          <mj-image
+            src="https://cdn-icons-png.flaticon.com/512/25/25231.png"
+            alt="GitHub"
+            href="https://github.com/FaridBerlin"
+            width="40px"
+            height="40px"
+          />
+        </mj-column>
+        <mj-column>
+          <mj-image
+            src="https://cdn-icons-png.flaticon.com/512/174/174857.png"
+            alt="LinkedIn"
+            href="https://www.linkedin.com/in/farid-hima-834521389/"
+            width="40px"
+            height="40px"
+          />
+        </mj-column> </mj-group></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      background-size="cover"
+      padding="20px 0"
+      padding-top="30px"
+      padding-right="30px"
+      padding-bottom="30px"
+      padding-left="30px"
+      background-color="#1bbfb4"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Interests</mj-text
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          padding="10px 25px"
+          line-height="1.5"
+          >AI Automation, Game Development, Content Creation, Fitness,
+          Chess</mj-text
+        ><mj-button
+          background-color="#00aaff"
+          border-radius="5px"
+          font-family="Arial, sans-serif"
+          inner-padding="10px 25px 10px 25px"
+          padding="10px 25px"
+          href="https://github.com/FaridBerlin?tab=repositories"
+          >Learn More</mj-button
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#39ad15"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#ffffff"
+          font-family="Arial, sans-serif"
+          font-size="24px"
+          padding="10px 25px"
+          line-height="1.5"
+          >Languages</mj-text
+        ><mj-text
+          align="center"
+          color="#00aaff"
+          font-family="Arial, sans-serif"
+          font-size="16px"
+          padding="10px 25px"
+          line-height="1.5"
+          ><span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >German</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >English</span
+          >
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Persian</span
+          >
+
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Kurdish</span
+          >
+
+          <span
+            style="
+              background-color: #1877f2;
+              color: #ffffff;
+              padding: 5px 10px;
+              margin: 2px;
+              display: inline-block;
+              border-radius: 5px;
+            "
+            >Arabic</span
+          ></mj-text
+        ></mj-column
+      ></mj-section
+    ><mj-raw></mj-raw
+    ><mj-section
+      background-repeat="no-repeat"
+      padding="20px 0"
+      background-color="#002202"
+      ><mj-column
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Arial, sans-serif"
+          font-size="12px"
+          padding="10px 25px"
+          line-height="1.5"
+          >© 2024 Farid Hima. All rights reserved.</mj-text
+        ><mj-text
+          align="center"
+          color="#666666"
+          font-family="Arial, sans-serif"
+          font-size="10px"
+          padding="10px 25px"
+          line-height="1.5"
+          >bughunterf@gmail.com | Berlin, Germany |
+          github.com/FaridBerlin</mj-text
+        ></mj-column
+      ></mj-section
+    >
+  </mj-body>
+</mjml>
